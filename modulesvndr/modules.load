@@ -64,6 +64,7 @@ lm3697_bl.ko
 ktd3136_bl.ko
 panel-nt36672c-tianma-fhdp-dsi-vdo-90hz-l19a.ko
 panel-ft8722-jdi-fhdp-dsi-vdo-90hz-l19a.ko
+drm_display_helper.ko
 mediatek-drm.ko
 aee_rs.ko
 mmprofile.ko
@@ -133,6 +134,7 @@ rt_pd_manager.ko
 mt6358_battery.ko
 pwm-mtk-disp.ko
 leds-mtk.ko
+mediatek-drm-gateic.ko
 leds-mtk-disp.ko
 leds-mtk-pwm.ko
 rt4831a_drv.ko
@@ -150,7 +152,9 @@ emi.ko
 mi-memory.ko
 emi-mpu.ko
 mediatek-cpufreq-hw.ko
+rfkill.ko
 cfg80211.ko
+libarc4.ko
 mac80211.ko
 tinysys-scmi.ko
 mtk-mbox-mailbox.ko
